@@ -5,7 +5,8 @@ The sensor we're using uses I2C to communicate. The gyroscope and accelerometer 
 ## Reading sensor output
 The accelerometer & gyroscope sensors are accessed differently from the magnetometer sensor.
 ### Accelerometer and Gyroscope ###
-Each of these sensors use 16-bit ADCs to store sensor output. To collect data, grab readings from each 8-bit sensor register at a time. The outputs are stored in two's complement, and in big endian format. The imu.py code grabs these values, and converts the two's complement to readable numbers (positive & negative). The max range for each of the sensors can be configured in config registers, to predefined values. I also use these max values to convert raw data into floating point data with units.
+Each of these sensors use 16-bit ADCs to store sensor output. To collect data, grab readings from each 8-bit sensor register at a time. The outputs are stored in two's complement, and in big endian format. The max range for each of the sensors can be configured in config registers, to predefined values. 
 ### Magnetometer ###
-As mentioned before, this sensor is "external" to the others. It's ADCs can be configured in either 14-bit or 16-bit modes, stored in little endian with two's complement. I've elected to read the data as 16 bits to be consistent with the other sensors. I also convert sensor readings from two's complement to natural numbers. Unlike the above sensors, the maximum value for the sensor output cannot be configured.  
+As mentioned before, this sensor is "external" to the others. It's ADCs can be configured in either 14-bit or 16-bit modes, stored in little endian with two's complement. Unlike the above sensors, the maximum value for the sensor output cannot be configured.  
+
 Before reading sensor data, this sensor must first be put in "Continuous" mode, so that it will capture data, and then overwrite that data on a read operation. To read the data, first read the data in the data registers. After read is complete, we *must* read the Status 2 register, or else the data registers will not update with new data.
