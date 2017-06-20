@@ -5,10 +5,12 @@ Fair warning, it's much more challenging to connect to the pi from Windows blind
 
 # Mac / Linux
 1. Enable SSH on the raspberry pi. Sorry, you'll need a monitor and stuff for this. If I've given you the pi, then it should already be enabled.
-2. Open terminal and run `ssh pi@raspberrypi.local`
-3. You might get a warning about verification, so ignore it and say "yes"
-4. Enter the password from Google Docs to connect to the pi!
-5. You're now connected to command line on the pi!
+2. Open terminal/command prompt
+3. If you've already connected to a different raspberry pi, run `ssh-keygen -R raspberrypi.local`. This will remove errors in the next step.
+4. Run `ssh pi@raspberrypi.local`
+5. You might get a warning about verification, so ignore it and say "yes"
+6. Enter the password from Google Docs to connect to the pi!
+7. You're now connected to command line on the pi!
 
 # Windows
 1. Download **_VNC Viewer_** from [here](https://www.realvnc.com/download/viewer/).
