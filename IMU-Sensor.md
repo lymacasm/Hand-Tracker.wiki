@@ -10,3 +10,8 @@ Each of these sensors use 16-bit ADCs to store sensor output. To collect data, g
 As mentioned before, this sensor is "external" to the others. It's ADCs can be configured in either 14-bit or 16-bit modes, stored in little endian with two's complement. Unlike the above sensors, the maximum value for the sensor output cannot be configured.  
 
 Before reading sensor data, this sensor must first be put in "Continuous" mode, so that it will capture data, and then overwrite that data on a read operation. To read the data, first read the data in the data registers. After read is complete, we *must* read the Status 2 register, or else the data registers will not update with new data.
+# Sensor Documentation Links
+[IMU Eval Board](https://media.digikey.com/pdf/Data%20Sheets/Sparkfun%20PDFs/MPU-9250_HookupGuide_Web.pdf)  
+[IMU Register Map](https://cdn.sparkfun.com/assets/learn_tutorials/5/5/0/MPU-9250-Register-Map.pdf)  
+[IMU Datasheet](https://www.invensense.com/wp-content/uploads/2015/02/MPU-9250-Datasheet.pdf)  
+[Magnetometer Datasheet](https://www.akm.com/akm/en/file/datasheet/AK8963C.pdf)
