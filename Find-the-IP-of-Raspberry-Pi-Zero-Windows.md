@@ -1,5 +1,5 @@
 # Overview
-To connect to the Raspberry Pi Zero over SSH or VNC using Windows, you'll need to know the IP address of your raspberry pi. This article will show you how to find that for a Windows computer. This page is very important if you ever want to [connect to your raspberry pi from a windows computer](https://github.com/lymacasm/Hand-Tracker/wiki/Connecting-to-Raspberry-Pi-from-Computer).
+To connect to the Raspberry Pi Zero over SSH or VNC using Windows, you'll need to know the IP address of your raspberry pi. This article will show you how to find that for a Windows computer. This page is very important if you ever want to [[connect to your raspberry pi from a windows computer|Connecting to Raspberry Pi from Computer]].
 # Steps
 1. Download nmap from [here](https://nmap.org/download.html).
 2. Note down your router IP information (System Preferences -> Network).
