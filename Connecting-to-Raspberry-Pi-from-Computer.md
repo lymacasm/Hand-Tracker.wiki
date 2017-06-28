@@ -12,7 +12,17 @@ Fair warning, it's much more challenging to connect to the pi from Windows blind
 6. Enter the password from Google Docs to connect to the pi!
 7. You're now connected to command line on the pi!
 
-# Windows
+# Windows - SSH
+Use this one if you just need command line.
+1. Download nmap from [here](https://nmap.org/download.html).
+2. Note down your router IP information (System Preferences -> Network).
+3. Run `nmap -sn 255.255.255.0/24` in command prompt, where you would replace `255.255.255` with your router ip info, e.g., `192.168.1`.
+4. After running the command, the IP of your raspberry pi should show up with hostname "raspberrypi".
+5. Open your favourite serial console that supports SSH, such as PuTTY or MobaXTerm, and start an SSH session. Use the IP of the raspberry pi to connect, and use username=pi, and the password from the google drive folder.
+6. There you go! You're now connected over SSH to your raspberry pi zero!
+
+# Windows - VNC
+Use this one if you would like to stream the pi desktop to your computer over the network.
 1. Download **_VNC Viewer_** from [here](https://www.realvnc.com/download/viewer/).
 2. Enable VNC on the raspberry pi (may need a monitor, keyboard & mouse anyways unless you know someone with Mac or Linux)  
 _Skip the following steps if you don't know your raspberry pi's IP address_  
