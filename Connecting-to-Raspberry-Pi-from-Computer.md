@@ -14,23 +14,17 @@ Fair warning, it's much more challenging to connect to the pi from Windows blind
 
 # Windows - SSH
 Use this one if you just need command line.
-1. Download nmap from [here](https://nmap.org/download.html).
-2. Note down your router IP information (System Preferences -> Network).
-3. Run `nmap -sn 255.255.255.0/24` in command prompt, where you would replace `255.255.255` with your router ip info, e.g., `192.168.1`.
-4. After running the command, the IP of your raspberry pi should show up with hostname "raspberrypi".
-5. Open your favourite serial console that supports SSH, such as PuTTY or MobaXTerm, and start an SSH session. Use the IP of the raspberry pi to connect, and use username=pi, and the password from the google drive folder.
-6. There you go! You're now connected over SSH to your raspberry pi zero!
+1. Enable SSH on the raspberry pi. Sorry, you'll need a monitor and stuff for this. If I've given you the pi, then it should already be enabled.
+2. Look to [this page]([[Find the IP of Raspberry Pi Zero Windows]]) to find the IP of your raspberry pi. 
+3. Download/Open your favourite serial console that supports SSH, such as [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [MobaXTerm](http://mobaxterm.mobatek.net/download.html). 
+4. Start an SSH session using the IP of the raspberry pi to connect. For a username, enter pi. The password can be retrieved from our google drive folder.
+5. There you go! You're now connected over SSH to your raspberry pi zero!
 
 # Windows - VNC
 Use this one if you would like to stream the pi desktop to your computer over the network.
 1. Download **_VNC Viewer_** from [here](https://www.realvnc.com/download/viewer/).
 2. Enable VNC on the raspberry pi (may need a monitor, keyboard & mouse anyways unless you know someone with Mac or Linux)  
-_Skip the following steps if you don't know your raspberry pi's IP address_  
-3. Download nmap from [here](https://nmap.org/download.html).
-4. Note down your router IP information (System Preferences -> Network).
-5. Run `nmap -sn 255.255.255.0/24` in command prompt, where you would replace `255.255.255` with your router ip info, e.g., `192.168.1`.
-6. After running the command, the IP of your raspberry pi should show up with hostname "raspberrypi".  
-_Skip the above steps if you don't know your raspberry pi's IP address_  
-7. Open VNC Viewer, and create a new session by inputing the IP address of the raspberry pi.
-8. Enter username: **pi** with password: **raspberry** (look in documentary in google docs for our internal password for all the pis I've gotten my hands on)
-9. You're now connected to desktop on the pi!
+3. Look to [this page]([[Find the IP of Raspberry Pi Zero Windows]]) to find the IP of your raspberry pi. 
+4. Open VNC Viewer, and create a new session by inputing the IP address of the raspberry pi.
+5. Enter username: **pi** with password: **raspberry** (look in documentary in google docs for our internal password for all the pis I've gotten my hands on)
+6. You're now connected to desktop on the pi!
