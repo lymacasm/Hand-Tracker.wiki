@@ -15,7 +15,7 @@ Fair warning, it's much more challenging to connect to the pi from Windows blind
 # Windows - SSH
 Use this one if you just need command line.
 1. Enable SSH on the raspberry pi. Sorry, you'll need a monitor and stuff for this. If I've given you the pi, then it should already be enabled.
-2. Look to [this page]([[Find the IP of Raspberry Pi Zero Windows]]) to find the IP of your raspberry pi. 
+2. Look to [this page](https://github.com/lymacasm/Hand-Tracker/wiki/Find-the-IP-of-Raspberry-Pi-Zero-Windows) to find the IP of your raspberry pi. 
 3. Download/Open your favourite serial console that supports SSH, such as [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [MobaXTerm](http://mobaxterm.mobatek.net/download.html). 
 4. Start an SSH session using the IP of the raspberry pi to connect. For a username, enter pi. The password can be retrieved from our google drive folder.
 5. There you go! You're now connected over SSH to your raspberry pi zero!
@@ -24,7 +24,7 @@ Use this one if you just need command line.
 Use this one if you would like to stream the pi desktop to your computer over the network.
 1. Download **_VNC Viewer_** from [here](https://www.realvnc.com/download/viewer/).
 2. Enable VNC on the raspberry pi (may need a monitor, keyboard & mouse anyways unless you know someone with Mac or Linux)  
-3. Look to [this page]([[Find the IP of Raspberry Pi Zero Windows]]) to find the IP of your raspberry pi. 
+3. Look to [this page](https://github.com/lymacasm/Hand-Tracker/wiki/Find-the-IP-of-Raspberry-Pi-Zero-Windows) to find the IP of your raspberry pi. 
 4. Open VNC Viewer, and create a new session by inputing the IP address of the raspberry pi.
 5. Enter username: **pi** with password: **raspberry** (look in documentary in google docs for our internal password for all the pis I've gotten my hands on)
 6. You're now connected to desktop on the pi!
