@@ -1,9 +1,9 @@
 # Overview
 The raspberry pi zero is a computer by its own right. You'll need a mouse, keyboard and hdmi monitor to interact with it. Because it uses micro usb with a single usb port, as well as a mini-hdmi connector, this can be challenging. That's why it's important to establish a method to connect to the pi from your PC!
 
-Fair warning, it's much more challenging to connect to the pi from Windows blind than with OSX or Linux. However, the method for Windows I've presented will also allow you to see the Raspbian GUI (Desktop of the pi), while Linux and OSX only show terminal (SSH).
+Fair warning, it's much more challenging to connect to the pi from Windows blind than with OSX or Linux. However, the method for Windows I've presented will also allow you to see the Raspbian GUI (Desktop of the pi), while Linux and OSX only show terminal (SSH). And for completeness, I've also documented how to connect to the pi from SSH on Windows.
 
-# Mac / Linux
+# Mac / Linux - SSH
 1. Enable SSH on the raspberry pi. Sorry, you'll need a monitor and stuff for this. If I've given you the pi, then it should already be enabled.
 2. Open terminal/command prompt
 3. If you've already connected to a different raspberry pi, run `ssh-keygen -R raspberrypi.local`. This will remove errors in the next step.
@@ -23,7 +23,7 @@ Use this one if you just need command line.
 # Windows - VNC
 Use this one if you would like to stream the pi desktop to your computer over the network.
 1. Download **_VNC Viewer_** from [here](https://www.realvnc.com/download/viewer/).
-2. Enable VNC on the raspberry pi (may need a monitor, keyboard & mouse anyways unless you know someone with Mac or Linux)  
+2. Enable VNC on the raspberry pi (may need a monitor, keyboard & mouse)  
 3. Look to [[this page|Find the IP of Raspberry Pi Zero Windows]] to find the IP of your raspberry pi. 
 4. Open VNC Viewer, and create a new session by inputing the IP address of the raspberry pi.
 5. Enter username: **pi** with password: **raspberry** (look in documentary in google docs for our internal password for all the pis I've gotten my hands on)
