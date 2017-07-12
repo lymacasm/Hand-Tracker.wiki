@@ -14,7 +14,6 @@ set number
 
 set expandtab
 set tabstop=4
-set list
 set backup
 ```
 4. Type `:wq` to save the file
